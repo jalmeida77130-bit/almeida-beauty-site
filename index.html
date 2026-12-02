@@ -295,6 +295,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <a href="https://wa.me/33633620037" style="text-decoration: none; border: 1px solid #493F40; padding: 14px 28px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">WhatsApp</a>
 <a href="https://www.instagram.com/almd.beautyy/" style="text-decoration: none; border: 1px solid #493F40; padding: 14px 28px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Instagram</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=1+chemin+des+Edits+77148+Salins" style="text-decoration: none; border: 1px solid #493F40; padding: 14px 28px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Itinéraire</a>
+<a href="#rappel" style="text-decoration: none; border: 1px solid #493F40; padding: 14px 28px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Être rappelé(e)</a>
 </div>
 </div>
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
@@ -308,6 +309,38 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <li style="display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid rgba(250,246,243,0.2)"><span style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #E3D6D1">Soins visage &amp; masques</span><span><strong style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 26px; line-height: 1.1; color: #FAF6F3">House of Peau</strong><span style="display: block; margin-top: 2px; font-size: 14px; color: #E3D6D1">Jelly masks, sérums, crèmes et nettoyants</span></span></li>
 </ul>
 </aside>
+</div>
+</section>
+
+<section id="rappel" style="background: #F3E9E5">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: #6E5F5D; font-weight: 400">Être rappelé(e)</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4.5vw, 54px); line-height: 1.1">Emma vous rappelle</h2>
+<p style="margin: 0; color: #6E5F5D; font-size: 17px; max-width: 30em">Laissez votre numéro et le soin qui vous intéresse : Emma vous rappelle rapidement pour fixer votre rendez-vous.</p>
+</div>
+<form id="form-rappel" novalidate style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400">Prénom *<input name="prenom" type="text" autocomplete="given-name" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400">Nom *<input name="nom" type="text" autocomplete="family-name" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400; grid-column: 1 / -1">Téléphone (numéro français) *<input name="telephone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400; grid-column: 1 / -1">Type de soin *<select name="soin" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%">
+<option value="" disabled selected>Choisissez un soin</option>
+<option>Manucure (semi-permanent, gainage, capsules)</option>
+<option>Pédicure</option>
+<option>Nail art</option>
+<option>Extension de cils</option>
+<option>Rehaussement de cils</option>
+<option>Sourcils (browlift, épilation au fil)</option>
+<option>Soin du visage</option>
+<option>Autre</option>
+</select></label>
+<label id="rappel-autre" style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400; grid-column: 1 / -1; display: none">Précisez le soin souhaité *<input name="soin_autre" type="text" style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: #6E5F5D; line-height: 1.5"><input name="consentement" type="checkbox" required style="width: 22px; height: 22px; margin: 2px 0 0; flex: none; accent-color: #493F40">J'accepte qu'Almeida Beauty utilise ces informations uniquement pour me rappeler au sujet de ma demande de rendez-vous. *</label>
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
+<p id="rappel-erreur" role="alert" style="grid-column: 1 / -1; margin: 0; color: #A33A3A; font-size: 15px; font-weight: 400"></p>
+<button type="submit" style="grid-column: 1 / -1; font: inherit; font-weight: 400; font-size: 17px; cursor: pointer; border: none; background: #493F40; color: #FAF6F3; padding: 14px 28px; border-radius: 999px; min-height: 52px">Demander à être rappelé(e)</button>
+<p style="grid-column: 1 / -1; margin: 0; font-size: 13px; color: #6E5F5D">* Champs obligatoires</p>
+</form>
 </div>
 </section>
 
@@ -325,7 +358,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; font-size: 14px; line-height: 1.65; color: #E3D6D1">
 <div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Mentions légales</h2><p style="margin: 0">Site www.almeidabeauty.fr, édité par :<br>Almeida Beauty, Emma Almeida, entrepreneur individuel (EI)<br>1 chemin des Edits, 77148 Salins<br>SIRET 132 588 930 00017 · immatriculée au RNE<br>Code APE 9602B (soins de beauté)<br>06 33 62 00 37 · contact@almeidabeauty.fr<br>Directrice de la publication : Emma Almeida</p></div>
 <div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Hébergement</h2><p style="margin: 0">Le site www.almeidabeauty.fr est hébergé par :<br>OVH SAS<br>2 rue Kellermann, 59100 Roubaix, France<br>www.ovhcloud.com</p></div>
-<div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Données personnelles</h2><p style="margin: 0">Ce site ne comporte pas de formulaire et ne dépose pas de cookie de mesure d'audience. Les avis Google sont affichés grâce au service Trustindex, qui charge un contenu externe. Les informations transmises par téléphone, e-mail, WhatsApp ou Instagram servent uniquement à la gestion de vos rendez-vous. Pour toute demande d'accès ou de suppression : contact@almeidabeauty.fr.</p></div>
+<div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Données personnelles</h2><p style="margin: 0">Ce site ne dépose pas de cookie de mesure d'audience. Le formulaire « Être rappelé(e) » recueille vos nom, prénom, numéro de téléphone et le soin souhaité, avec votre accord, dans le seul but de vous recontacter. Ces données ne sont ni revendues ni utilisées pour de la publicité, et sont supprimées au plus tard 3 mois après votre demande. Les avis Google sont affichés grâce au service Trustindex, qui charge un contenu externe. Les informations transmises par téléphone, e-mail, WhatsApp ou Instagram servent uniquement à la gestion de vos rendez-vous. Pour toute demande d'accès ou de suppression : contact@almeidabeauty.fr.</p></div>
 </div>
 </section>
 </footer>
@@ -468,6 +501,42 @@ document.addEventListener('keydown',function(e){if(!v.classList.contains('ouvert
 var tx=null;
 v.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
 v.addEventListener('touchend',function(e){if(tx===null)return;var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)montrer(cur+(d<0?1:-1));tx=null;});
+})();
+// 3. Formulaire « Être rappelé(e) »
+(function(){
+var CLE_WEB3FORMS='';
+var f=document.getElementById('form-rappel');if(!f)return;
+var sel=f.elements.soin,autre=document.getElementById('rappel-autre'),err=document.getElementById('rappel-erreur');
+sel.addEventListener('change',function(){var on=sel.value==='Autre';autre.style.display=on?'flex':'none';f.elements.soin_autre.required=on;});
+function tel(v){v=v.replace(/[\s.\-()]/g,'');if(/^(\+33|0033)[1-9]\d{8}$/.test(v))return '0'+v.slice(v.length-9);if(/^0[1-9]\d{8}$/.test(v))return v;return null;}
+function marque(el,ok){el.setAttribute('aria-invalid',ok?'false':'true');el.style.borderColor=ok?'#D9C9C3':'#A33A3A';}
+f.addEventListener('submit',function(e){
+  e.preventDefault();var E=f.elements,msgs=[],premier=null;
+  function verif(el,ok,m){marque(el,ok);if(!ok){msgs.push(m);if(!premier)premier=el;}}
+  verif(E.prenom,E.prenom.value.trim().length>0,'Indiquez votre prénom.');
+  verif(E.nom,E.nom.value.trim().length>0,'Indiquez votre nom.');
+  var t=tel(E.telephone.value);verif(E.telephone,!!t,'Indiquez un numéro de téléphone français valide (ex. 06 12 34 56 78).');
+  verif(E.soin,!!E.soin.value,'Choisissez un type de soin.');
+  if(E.soin.value==='Autre')verif(E.soin_autre,E.soin_autre.value.trim().length>0,'Précisez le soin souhaité.');
+  if(!E.consentement.checked){msgs.push('Cochez la case d’accord pour être rappelé(e).');if(!premier)premier=E.consentement;}
+  if(msgs.length){err.textContent=msgs.join(' ');premier.focus();return;}
+  if(E.botcheck.checked)return;
+  err.textContent='';
+  var soin=E.soin.value==='Autre'?'Autre : '+E.soin_autre.value.trim():E.soin.value;
+  var tf=t.replace(/(\d{2})(?=\d)/g,'$1 ');
+  var nomc=E.prenom.value.trim()+' '+E.nom.value.trim();
+  function merci(txt){f.innerHTML='<p style="grid-column:1/-1;margin:0;font-size:18px;line-height:1.6">'+txt+'</p>';}
+  if(CLE_WEB3FORMS){
+    var b=f.querySelector('button');b.disabled=true;b.textContent='Envoi en cours…';
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CLE_WEB3FORMS,subject:'Demande de rappel : '+nomc,from_name:'Site Almeida Beauty','Prénom':E.prenom.value.trim(),'Nom':E.nom.value.trim(),'Téléphone':tf,'Soin souhaité':soin,'Consentement':'Oui'})})
+    .then(function(r){return r.json();}).then(function(d){if(d.success){merci('Merci '+E.prenom.value.trim()+' ! Votre demande est bien envoyée. Emma vous rappelle très vite au '+tf+'.');}else{throw 0;}})
+    .catch(function(){b.disabled=false;b.textContent='Demander à être rappelé(e)';err.textContent='L’envoi n’a pas fonctionné. Appelez-nous au 06 33 62 00 37 ou écrivez sur WhatsApp.';});
+  }else{
+    var m='Bonjour, je souhaite être rappelé(e).\nNom : '+nomc+'\nTéléphone : '+tf+'\nSoin souhaité : '+soin;
+    window.open('https://wa.me/33633620037?text='+encodeURIComponent(m),'_blank');
+    merci('Merci '+E.prenom.value.trim()+' ! Votre demande s’ouvre dans WhatsApp : appuyez sur « Envoyer » pour la transmettre à Emma.');
+  }
+});
 })();
 </script>
 </body>
