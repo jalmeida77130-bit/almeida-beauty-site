@@ -19,6 +19,11 @@
 body{margin:0;background:#FAF6F3}
 html{scroll-behavior:smooth}
 a{color:#493F40}a:hover{color:#8A6F6A}
+.defile-piste{animation:defile 60s linear infinite}
+.defile:hover .defile-piste,.defile:focus-within .defile-piste{animation-play-state:paused}
+@keyframes defile{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 8px))}}
+@media (max-width: 760px){.defile-img{height:320px !important;width:240px !important}.defile-piste{animation-duration:45s}}
+@media (prefers-reduced-motion: reduce){.defile-piste{animation:none}.defile{overflow-x:auto !important}}
 .barre-rdv{display:none}
 @media (max-width: 760px){.barre-rdv{display:flex}#top{padding-bottom:84px}}
 </style>
@@ -200,16 +205,31 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 </div>
 <a href="https://www.instagram.com/almd.beautyy/" style="text-decoration: none; border: 1px solid #493F40; padding: 12px 24px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#493F40" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8"></circle></svg>Plus de photos sur @almd.beautyy</a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
-<img loading="lazy" src="images/ongles-nail-art.jpg" alt="Nail art : ongles longs rose, rouge pailleté et fleur" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/cils-sourcils.jpg" alt="Rehaussement de cils et sourcils structurés" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/ongles-french.jpg" alt="French manucure sur ongles en amande" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/ongles-rouge.jpg" alt="Semi-permanent rouge sur ongles courts" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/ongles-nude-paillettes.jpg" alt="Semi-permanent nude avec deux ongles pailletés" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/ongles-rose-paillete.jpg" alt="Semi-permanent rose nude avec un ongle pailleté" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/ongles-french-amande.jpg" alt="French blanche sur ongles longs en amande" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/realisation-ongles-2.jpg" alt="Pose rose nude sur ongles courts arrondis" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
-<img loading="lazy" src="images/ongles-rose-brillant.jpg" alt="Ongles rose brillant, finition gel" style="display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 16px">
+<div class="defile" style="position: relative; overflow: hidden; margin: 0 -24px; padding: 0 24px">
+<div class="defile-piste" style="display: flex; gap: 16px; width: max-content">
+<div style="display: flex; gap: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-nail-art.jpg" alt="Nail art : ongles longs rose, rouge pailleté et fleur" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/cils-sourcils.jpg" alt="Rehaussement de cils et sourcils structurés" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-french.jpg" alt="French manucure sur ongles en amande" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-rouge.jpg" alt="Semi-permanent rouge sur ongles courts" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-nude-paillettes.jpg" alt="Semi-permanent nude avec deux ongles pailletés" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-rose-paillete.jpg" alt="Semi-permanent rose nude avec un ongle pailleté" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-french-amande.jpg" alt="French blanche sur ongles longs en amande" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/realisation-ongles-2.jpg" alt="Pose rose nude sur ongles courts arrondis" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-rose-brillant.jpg" alt="Ongles rose brillant, finition gel" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+</div>
+<div aria-hidden="true" style="display: flex; gap: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/realisation-ongles-2.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+<img loading="lazy" class="defile-img" src="images/ongles-rose-brillant.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px">
+</div>
+</div>
 </div>
 </section>
 
