@@ -338,7 +338,10 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <label style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: #6E5F5D; line-height: 1.5"><input name="consentement" type="checkbox" required style="width: 22px; height: 22px; margin: 2px 0 0; flex: none; accent-color: #493F40">J'accepte qu'Almeida Beauty utilise ces informations uniquement pour me rappeler au sujet de ma demande de rendez-vous. *</label>
 <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
 <p id="rappel-erreur" role="alert" style="grid-column: 1 / -1; margin: 0; color: #A33A3A; font-size: 15px; font-weight: 400"></p>
-<button type="submit" style="grid-column: 1 / -1; font: inherit; font-weight: 400; font-size: 17px; cursor: pointer; border: none; background: #493F40; color: #FAF6F3; padding: 14px 28px; border-radius: 999px; min-height: 52px">Demander à être rappelé(e)</button>
+<div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px">
+<button type="submit" data-envoi="email" style="flex: 1 1 220px; font: inherit; font-weight: 400; font-size: 17px; cursor: pointer; border: none; background: #493F40; color: #FAF6F3; padding: 14px 28px; border-radius: 999px; min-height: 52px">Envoyer la demande</button>
+<button type="submit" data-envoi="whatsapp" style="flex: 1 1 220px; font: inherit; font-weight: 400; font-size: 17px; cursor: pointer; border: 1px solid #493F40; background: #FFFFFF; color: #493F40; padding: 14px 28px; border-radius: 999px; min-height: 52px">Envoyer par WhatsApp</button>
+</div>
 <p style="grid-column: 1 / -1; margin: 0; font-size: 13px; color: #6E5F5D">* Champs obligatoires</p>
 </form>
 </div>
@@ -504,14 +507,15 @@ v.addEventListener('touchend',function(e){if(tx===null)return;var d=e.changedTou
 })();
 // 3. Formulaire « Être rappelé(e) »
 (function(){
-var CLE_WEB3FORMS='';
+var CLE_WEB3FORMS='03fdc378-faa2-4a96-b83e-c8ff781d4f97',mode='email';
+[].forEach.call(document.querySelectorAll('#form-rappel [data-envoi]'),function(b){b.addEventListener('click',function(){mode=b.getAttribute('data-envoi');});});
 var f=document.getElementById('form-rappel');if(!f)return;
 var sel=f.elements.soin,autre=document.getElementById('rappel-autre'),err=document.getElementById('rappel-erreur');
 sel.addEventListener('change',function(){var on=sel.value==='Autre';autre.style.display=on?'flex':'none';f.elements.soin_autre.required=on;});
 function tel(v){v=v.trim();var d=v.replace(/[^\d]/g,'');if(!/^\+?[\d\s.\-()]+$/.test(v)||d.length<8||d.length>15)return null;return v;}
 function marque(el,ok){el.setAttribute('aria-invalid',ok?'false':'true');el.style.borderColor=ok?'#D9C9C3':'#A33A3A';}
 f.addEventListener('submit',function(e){
-  e.preventDefault();var E=f.elements,msgs=[],premier=null;
+  e.preventDefault();if(e.submitter&&e.submitter.getAttribute('data-envoi'))mode=e.submitter.getAttribute('data-envoi');var E=f.elements,msgs=[],premier=null;
   function verif(el,ok,m){marque(el,ok);if(!ok){msgs.push(m);if(!premier)premier=el;}}
   verif(E.prenom,E.prenom.value.trim().length>0,'Indiquez votre prénom.');
   verif(E.nom,E.nom.value.trim().length>0,'Indiquez votre nom.');
@@ -526,11 +530,11 @@ f.addEventListener('submit',function(e){
   var tf=t;
   var nomc=E.prenom.value.trim()+' '+E.nom.value.trim();
   function merci(txt){f.innerHTML='<p style="grid-column:1/-1;margin:0;font-size:18px;line-height:1.6">'+txt+'</p>';}
-  if(CLE_WEB3FORMS){
-    var b=f.querySelector('button');b.disabled=true;b.textContent='Envoi en cours…';
+  if(mode==='email'&&CLE_WEB3FORMS){
+    var b=f.querySelector('[data-envoi=email]');b.disabled=true;b.textContent='Envoi en cours…';
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CLE_WEB3FORMS,subject:'Demande de rappel : '+nomc,from_name:'Site Almeida Beauty','Prénom':E.prenom.value.trim(),'Nom':E.nom.value.trim(),'Téléphone':tf,'Soin souhaité':soin,'Consentement':'Oui'})})
     .then(function(r){return r.json();}).then(function(d){if(d.success){merci('Merci '+E.prenom.value.trim()+' ! Votre demande est bien envoyée. Emma vous rappelle très vite au '+tf+'.');}else{throw 0;}})
-    .catch(function(){b.disabled=false;b.textContent='Demander à être rappelé(e)';err.textContent='L’envoi n’a pas fonctionné. Appelez-nous au 06 33 62 00 37 ou écrivez sur WhatsApp.';});
+    .catch(function(){b.disabled=false;b.textContent='Envoyer la demande';err.textContent='L’envoi n’a pas fonctionné. Réessayez avec « Envoyer par WhatsApp » ou appelez le 06 33 62 00 37.';});
   }else{
     var m='Bonjour, je souhaite être rappelé(e).\nNom : '+nomc+'\nTéléphone : '+tf+'\nSoin souhaité : '+soin;
     window.open('https://wa.me/33633620037?text='+encodeURIComponent(m),'_blank');
