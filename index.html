@@ -322,7 +322,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <form id="form-rappel" novalidate style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400">Prénom *<input name="prenom" type="text" autocomplete="given-name" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400">Nom *<input name="nom" type="text" autocomplete="family-name" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400; grid-column: 1 / -1">Téléphone (numéro français) *<input name="telephone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400; grid-column: 1 / -1">Téléphone *<input name="telephone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 400; grid-column: 1 / -1">Type de soin *<select name="soin" required style="font: inherit; font-weight: 300; font-size: 16px; color: #493F40; background: #FFFFFF; border: 1px solid #D9C9C3; border-radius: 12px; padding: 12px 14px; min-height: 48px; box-sizing: border-box; width: 100%">
 <option value="" disabled selected>Choisissez un soin</option>
 <option>Manucure (semi-permanent, gainage, capsules)</option>
@@ -508,14 +508,14 @@ var CLE_WEB3FORMS='';
 var f=document.getElementById('form-rappel');if(!f)return;
 var sel=f.elements.soin,autre=document.getElementById('rappel-autre'),err=document.getElementById('rappel-erreur');
 sel.addEventListener('change',function(){var on=sel.value==='Autre';autre.style.display=on?'flex':'none';f.elements.soin_autre.required=on;});
-function tel(v){v=v.replace(/[\s.\-()]/g,'');if(/^(\+33|0033)[1-9]\d{8}$/.test(v))return '0'+v.slice(v.length-9);if(/^0[1-9]\d{8}$/.test(v))return v;return null;}
+function tel(v){v=v.trim();var d=v.replace(/[^\d]/g,'');if(!/^\+?[\d\s.\-()]+$/.test(v)||d.length<8||d.length>15)return null;return v;}
 function marque(el,ok){el.setAttribute('aria-invalid',ok?'false':'true');el.style.borderColor=ok?'#D9C9C3':'#A33A3A';}
 f.addEventListener('submit',function(e){
   e.preventDefault();var E=f.elements,msgs=[],premier=null;
   function verif(el,ok,m){marque(el,ok);if(!ok){msgs.push(m);if(!premier)premier=el;}}
   verif(E.prenom,E.prenom.value.trim().length>0,'Indiquez votre prénom.');
   verif(E.nom,E.nom.value.trim().length>0,'Indiquez votre nom.');
-  var t=tel(E.telephone.value);verif(E.telephone,!!t,'Indiquez un numéro de téléphone français valide (ex. 06 12 34 56 78).');
+  var t=tel(E.telephone.value);verif(E.telephone,!!t,'Indiquez un numéro de téléphone valide.');
   verif(E.soin,!!E.soin.value,'Choisissez un type de soin.');
   if(E.soin.value==='Autre')verif(E.soin_autre,E.soin_autre.value.trim().length>0,'Précisez le soin souhaité.');
   if(!E.consentement.checked){msgs.push('Cochez la case d’accord pour être rappelé(e).');if(!premier)premier=E.consentement;}
@@ -523,7 +523,7 @@ f.addEventListener('submit',function(e){
   if(E.botcheck.checked)return;
   err.textContent='';
   var soin=E.soin.value==='Autre'?'Autre : '+E.soin_autre.value.trim():E.soin.value;
-  var tf=t.replace(/(\d{2})(?=\d)/g,'$1 ');
+  var tf=t;
   var nomc=E.prenom.value.trim()+' '+E.nom.value.trim();
   function merci(txt){f.innerHTML='<p style="grid-column:1/-1;margin:0;font-size:18px;line-height:1.6">'+txt+'</p>';}
   if(CLE_WEB3FORMS){
