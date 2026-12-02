@@ -54,7 +54,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 
 <section style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<a href="#prestations" style="align-self: flex-start; text-decoration: none; background: #CCB5AF; padding: 8px 18px; border-radius: 999px; font-size: 14px; font-weight: 400">Offre de lancement : −15 % jusqu'au 31/12</a>
+<a class="promo-lancement" href="#prestations" style="align-self: flex-start; text-decoration: none; background: #CCB5AF; padding: 8px 18px; border-radius: 999px; font-size: 14px; font-weight: 400">Offre de lancement : −15 % jusqu'au 31/12</a>
 <p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: #6E5F5D; font-weight: 400">Institut de beauté · Salins (77)</p>
 <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(44px, 6vw, 76px); line-height: 1.02; letter-spacing: -0.01em">Une parenthèse beauté, <em style="font-weight: 400">tout en douceur</em></h1>
 <p style="margin: 0; max-width: 34em; font-size: 19px; color: #6E5F5D">Ongles, cils et soins du visage à Salins, près de Montereau. Une seule cliente à la fois, des produits professionnels et des rendez-vous 7j/7 de 8h à 22h, même après le travail.</p>
@@ -97,7 +97,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: #6E5F5D; font-weight: 400">Prestations &amp; tarifs</p>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4.5vw, 54px); line-height: 1.1">Des soins sur mesure, pour vous sentir belle au naturel</h2>
 </div>
-<div style="background: #CCB5AF; border-radius: 20px; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<div class="promo-lancement" style="background: #CCB5AF; border-radius: 20px; padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
 <span style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 40px; line-height: 1">−15 %</span>
 <span style="flex: 1 1 320px"><strong style="font-weight: 500">Offre de lancement jusqu'au 31 décembre 2026</strong><br>Sur toutes les prestations, sauf les déposes et l'épilation au fil.</span>
 </div>
@@ -545,7 +545,7 @@ f.addEventListener('submit',function(e){
 // 4. Promotion -15 % : prix barrés jusqu'à la date de fin (pour retirer : mettre PROMO_FIN à '' ou supprimer ce bloc)
 (function(){
 var PROMO_FIN='2026-12-31',PROMO_TAUX=15;
-if(!PROMO_FIN||new Date()>new Date(PROMO_FIN+'T23:59:59'))return;
+if(!PROMO_FIN||new Date()>new Date(PROMO_FIN+'T23:59:59')){[].forEach.call(document.querySelectorAll('.promo-lancement'),function(el){el.style.display='none';});return;}
 var sec=document.getElementById('prestations');if(!sec)return;
 function fmt(n){return n.toFixed(2).replace('.',',').replace(',00','')+' €';}
 [].forEach.call(sec.querySelectorAll('li'),function(li){
