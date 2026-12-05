@@ -32,6 +32,10 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 @media (prefers-reduced-motion: reduce){.bandeau-piste{animation:none}}
 .barre-rdv{display:none}
 @media (max-width: 760px){.barre-rdv{display:flex}#top{padding-bottom:144px}}
+.hero-pause{position:absolute;right:16px;bottom:16px;width:44px;height:44px;border-radius:50%;border:none;background:rgba(250,246,243,.85);color:#493F40;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:.75;transition:opacity .2s}
+.hero-pause:hover,.hero-pause:focus-visible{opacity:1}
+.hero-pause[hidden]{display:none}
+@media (max-width: 760px){.hero{padding-top:8px !important;gap:36px !important}.hero-media{order:-1}.hero-video{height:min(460px,58vh) !important;border-radius:220px 220px 16px 16px !important}}
 </style>
 <style>img{max-width:100%}</style>
 </head>
@@ -52,7 +56,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 </nav>
 </header>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<section class="hero" style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <a class="promo-lancement" href="#prestations" style="align-self: flex-start; text-decoration: none; background: #CCB5AF; padding: 8px 18px; border-radius: 999px; font-size: 14px; font-weight: 400">Offre de lancement : −15 % jusqu'au 31/12</a>
 <p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: #6E5F5D; font-weight: 400">Institut de beauté · Salins (77)</p>
@@ -72,8 +76,12 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <li>Coin détente thé &amp; café</li>
 </ul>
 </div>
-<div style="flex: 1 1 360px; min-width: 0; position: relative">
-<img src="images/institut-accueil.jpg" alt="L'institut Almeida Beauty : poste ongles, coin café et cabine de soin" style="display: block; width: 100%; height: 620px; object-fit: cover; border-radius: 300px 300px 20px 20px">
+<div class="hero-media" style="flex: 1 1 360px; min-width: 0; position: relative">
+<video class="hero-video" muted loop playsinline preload="auto" poster="images/hero-institut-affiche.jpg" aria-label="Vidéo de l'institut Almeida Beauty : l'accueil, la pose de gainage, les ongles, le nuancier, les cils, la cabine de soin et le coin détente" style="display: block; width: 100%; height: 620px; object-fit: cover; border-radius: 300px 300px 20px 20px; background: #EFE4E0">
+<source src="images/hero-institut.webm" type="video/webm">
+<source src="images/hero-institut.mp4" type="video/mp4">
+</video>
+<button type="button" class="hero-pause" aria-label="Mettre la vidéo en pause" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect class="ic-pause" x="6" y="5" width="4" height="14" rx="1"></rect><rect class="ic-pause" x="14" y="5" width="4" height="14" rx="1"></rect><path class="ic-play" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" style="display:none"></path></svg></button>
 </div>
 </section>
 
@@ -593,5 +601,18 @@ function fmt(n){return n.toFixed(2).replace('.',',').replace(',00','')+' €';}
 </script>
 <!-- 5. Statistiques de visite GoatCounter (sans cookie) -->
 <script data-goatcounter="https://almeidabeauty.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function(){
+var v=document.querySelector('.hero-video'),b=document.querySelector('.hero-pause');if(!v)return;
+var reduit=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,arret=reduit,visible=true;
+function icones(){var p=v.paused;b.querySelectorAll('.ic-pause').forEach(function(e){e.style.display=p?'none':'';});b.querySelector('.ic-play').style.display=p?'':'none';b.setAttribute('aria-label',p?'Lancer la vidéo':'Mettre la vidéo en pause');}
+function lancer(){if(arret||!visible)return;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){icones();});}
+v.addEventListener('play',icones);v.addEventListener('pause',icones);
+b.hidden=false;icones();
+b.addEventListener('click',function(){if(v.paused){arret=false;lancer();}else{arret=true;v.pause();}});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){visible=e[0].isIntersecting;if(visible)lancer();else v.pause();}).observe(v);}else lancer();
+document.addEventListener('visibilitychange',function(){if(!document.hidden)lancer();});
+})();
+</script>
 </body>
 </html>
