@@ -1,5 +1,5 @@
 /* Thème de Noël Almeida Beauty : actif du 1er décembre au 6 janvier inclus, chaque année.
-   Bandeau « Joyeux Noël », guirlande de sapin à boules, flocons et cristaux de neige sur toute la page.
+   Bandeau « Joyeux Noël », suspensions dorées épurées, flocons et cristaux de neige sur toute la page.
    Pour le couper tout de suite : mettre ACTIF=false. */
 (function(){
 var ACTIF=true;
@@ -8,19 +8,17 @@ var test=/[?&]noel=1/.test(location.search);
 if(!test&&(!ACTIF||!((m===11)||(m===0&&j<=6))))return;
 
 var or='#B08A5B';
-// Guirlande de sapin (motif répété) avec boules dorées et bordeaux
-function swag(x,boule){
-  return '<path d="M'+x+' 3 Q'+(x+80)+' 30 '+(x+160)+' 3" fill="none" stroke="#2F4A3C" stroke-width="8" stroke-dasharray="1.6 1.2" stroke-linecap="round"/>'+
-  '<path d="M'+x+' 4 Q'+(x+80)+' 29 '+(x+160)+' 4" fill="none" stroke="#557A62" stroke-width="4.5" stroke-dasharray="1 2.2" stroke-linecap="round"/>'+
-  '<path d="M'+x+' 2 Q'+(x+80)+' 28 '+(x+160)+' 2" fill="none" stroke="#C9A46A" stroke-width=".8" opacity=".9"/>'+
-  '<line x1="'+(x+80)+'" y1="17" x2="'+(x+80)+'" y2="23" stroke="#B08A5B" stroke-width=".8"/>'+
-  '<rect x="'+(x+78)+'" y="22" width="4" height="3" rx=".6" fill="#B08A5B"/>'+
-  '<circle cx="'+(x+80)+'" cy="31" r="6.5" fill="'+boule+'"/>'+
-  '<circle cx="'+(x+77.8)+'" cy="28.8" r="1.8" fill="#FFFFFF" opacity=".55"/>'+
-  '<path d="M'+x+' 0 l1.6 3.4 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="#D7B57F"/>';
-}
-var guirlande='<svg xmlns="http://www.w3.org/2000/svg" width="320" height="40" viewBox="0 0 320 40">'+
-  swag(0,'#C9A46A')+swag(160,'#8C4A3E')+'</svg>';
+// Suspensions dorées épurées : fils fins, cercle, étoile, losange (motif répété)
+var G='#B08A5B',G2='#D7B57F';
+function fil(x,y){return '<line x1="'+x+'" y1="1" x2="'+x+'" y2="'+y+'" stroke="'+G+'" stroke-width=".7"/>';}
+function etoile(x,y,r){return '<path d="M'+x+' '+(y-r)+'Q'+x+' '+y+' '+(x+r*.8)+' '+y+'Q'+x+' '+y+' '+x+' '+(y+r)+'Q'+x+' '+y+' '+(x-r*.8)+' '+y+'Q'+x+' '+y+' '+x+' '+(y-r)+'z" fill="'+G2+'"/>';}
+var guirlande='<svg xmlns="http://www.w3.org/2000/svg" width="300" height="52" viewBox="0 0 300 52">'+
+  fil(30,24)+'<circle cx="30" cy="31" r="7" fill="none" stroke="'+G+'" stroke-width="1"/><circle cx="30" cy="31" r="2" fill="'+G2+'"/>'+
+  fil(95,12)+etoile(95,20,8)+
+  fil(160,32)+'<path d="M160 33l6 7-6 9-6-9z" fill="none" stroke="'+G+'" stroke-width="1"/><path d="M154 40h12" stroke="'+G+'" stroke-width=".7"/>'+
+  fil(222,18)+'<circle cx="222" cy="24" r="5.5" fill="'+G2+'"/><circle cx="220.3" cy="22.3" r="1.5" fill="#FFFFFF" opacity=".6"/>'+
+  fil(270,8)+etoile(270,14,5)+
+  '</svg>';
 var css=document.createElement('style');
 css.textContent=
 '.noel-bandeau{font-family:"Jost",sans-serif;font-weight:400;text-align:center;color:#FAF6F3;background:#493F40;padding:10px 16px;margin:0;position:relative;z-index:2}'+
@@ -28,10 +26,10 @@ css.textContent=
 '.noel-bandeau span{color:#D7B57F;margin:0 12px;font-size:11px;vertical-align:3px;display:inline-block;animation:noel-scintille 3s ease-in-out infinite}'+
 '.noel-bandeau span+em+span{animation-delay:1.5s}'+
 '@keyframes noel-scintille{0%,100%{opacity:.5;transform:scale(.85)}50%{opacity:1;transform:scale(1.15)}}'+
-'.noel-guirlande{height:40px;margin-bottom:-22px;position:relative;z-index:3;pointer-events:none;'+
-'background:url("data:image/svg+xml,'+encodeURIComponent(guirlande)+'") repeat-x center top;background-size:320px 40px}'+
+'.noel-guirlande{border-top:1px solid #B08A5B;height:52px;margin-bottom:-26px;position:relative;z-index:3;pointer-events:none;'+
+'background:url("data:image/svg+xml,'+encodeURIComponent(guirlande)+'") repeat-x center top;background-size:300px 52px}'+
 '.noel-flocons{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:30}'+
-'@media (max-width:760px){.noel-bandeau em{font-size:17px}.noel-guirlande{height:34px;background-size:272px 34px;margin-bottom:-14px}}'+
+'@media (max-width:760px){.noel-bandeau em{font-size:17px}.noel-guirlande{height:44px;background-size:254px 44px;margin-bottom:-18px}}'+
 '@media (prefers-reduced-motion: reduce){.noel-bandeau span{animation:none}}';
 document.head.appendChild(css);
 
