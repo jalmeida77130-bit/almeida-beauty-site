@@ -11,10 +11,20 @@
 <meta property="og:title" content="Almeida Beauty – Institut de beauté à Salins">
 <meta property="og:description" content="Ongles, cils, sourcils et soins du visage à Salins (77), uniquement sur rendez-vous.">
 <meta property="og:url" content="https://almeidabeauty.fr/">
-<meta property="og:image" content="https://almeidabeauty.fr/images/institut-accueil.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Jost:wght@300;400;500&amp;display=swap">
+<meta property="og:image" content="https://almeidabeauty.fr/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF6F3">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Almeida Beauty", "url": "https://almeidabeauty.fr/", "telephone": "+33633620037", "email": "contact@almeidabeauty.fr", "image": "https://almeidabeauty.fr/images/institut-accueil.jpg", "priceRange": "€€", "address": {"@type": "PostalAddress", "streetAddress": "1 chemin des Edits", "postalCode": "77148", "addressLocality": "Salins", "addressRegion": "Île-de-France", "addressCountry": "FR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "09:00", "closes": "22:00"}], "areaServed": [{"@type": "City", "name": "Salins"}, {"@type": "City", "name": "Montereau-Fault-Yonne"}, {"@type": "City", "name": "Varennes-sur-Seine"}, {"@type": "City", "name": "La Grande-Paroisse"}, {"@type": "City", "name": "Donnemarie-Dontilly"}, {"@type": "City", "name": "Nangis"}, {"@type": "City", "name": "Moret-Loing-et-Orvanne"}, {"@type": "City", "name": "Bray-sur-Seine"}, {"@type": "City", "name": "Champagne-sur-Seine"}, {"@type": "City", "name": "Le Châtelet-en-Brie"}, {"@type": "City", "name": "Pont-sur-Yonne"}, {"@type": "City", "name": "Fontainebleau"}, {"@type": "City", "name": "Provins"}, {"@type": "City", "name": "Nemours"}, {"@type": "City", "name": "Melun"}, {"@type": "City", "name": "Dammarie-les-Lys"}, {"@type": "City", "name": "Sens"}], "sameAs": ["https://www.instagram.com/almd.beautyy/"], "@id": "https://almeidabeauty.fr/#institut", "paymentAccepted": "Espèces, carte bancaire, Apple Pay, Google Pay", "currenciesAccepted": "EUR", "hasMap": "https://www.google.com/maps/search/?api=1&query=1+chemin+des+Edits+77148+Salins", "potentialAction": {"@type": "ReserveAction", "target": "https://www.planity.com/almeida-beauty-77148-salins"}}</script>
+<link rel="preload" href="polices/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Jost';font-style:normal;font-weight:100 900;font-display:swap;src:url(polices/jost-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(polices/cormorant-garamond-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(polices/cormorant-garamond-latin-wght-italic.woff2) format('woff2')}
+</style>
 <style>
 body{margin:0;background:#FAF6F3}
 html{scroll-behavior:smooth}
@@ -46,6 +56,29 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 .lien-wa a{color:#493F40;font-weight:400}
 .barre-rdv .rdv-ico{flex:none !important;width:48px;padding:0 !important}
 #avis-clientes > figure:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: 100%; max-width: 548px; }
+.tarifs{scroll-margin-top:16px}
+.tarifs-acces{display:none}
+.faq details{border-top:1px solid #E3D6D1}
+.faq details:last-child{border-bottom:1px solid #E3D6D1}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:18px;font-weight:400;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:26px;line-height:1;color:#8A6F6A}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0;padding:0 32px 20px 0;color:#6E5F5D}
+.avis-aide{display:none}
+@media (max-width: 760px){
+.menu{width:100%;flex-wrap:nowrap !important;justify-content:space-between;gap:8px !important;font-size:clamp(13px,3.8vw,15px) !important}
+.menu a{padding:10px 0;white-space:nowrap}
+.menu .menu-rdv{display:none !important}
+header{padding-bottom:12px !important}
+.hero-video{height:min(340px,40vh) !important}
+.hero li a{display:inline-block;padding:4px 0}
+.tarifs-acces{display:flex;flex-wrap:wrap;gap:10px}
+.tarifs-acces a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:8px 18px;border:1px solid #493F40;border-radius:999px;text-decoration:none;font-size:15px;font-weight:400}
+#avis-clientes{display:flex !important;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px !important;margin:0 -24px;padding:0 24px 8px;width:auto !important;max-width:none !important;align-self:stretch;scroll-padding:0 24px;-webkit-overflow-scrolling:touch}
+#avis-clientes > figure,#avis-clientes > figure:last-child:nth-child(odd){flex:0 0 84%;scroll-snap-align:center;padding:28px 22px !important;max-width:none}
+.avis-aide{display:block}
+}
 </style>
 <style>img{max-width:100%}</style>
 </head>
@@ -57,12 +90,12 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <span style="display: flex; align-items: center; gap: 8px; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 500; line-height: 1">E<span style="width: 1px; height: 30px; background: #493F40"></span>A</span>
 <span style="font-size: 13px; letter-spacing: 0.32em; font-weight: 400">ALMEIDA BEAUTY</span>
 </a>
-<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 400">
+<nav class="menu" aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 400">
 <a href="#prestations" style="text-decoration: none">Prestations</a>
 <a href="#institut" style="text-decoration: none">L'institut</a>
 <a href="#realisations" style="text-decoration: none">Réalisations</a>
 <a href="#contact" style="text-decoration: none">Infos pratiques</a>
-<a href="https://www.planity.com/almeida-beauty-77148-salins" target="_blank" rel="noopener" data-goatcounter-click="planity-entete" style="text-decoration: none; background: #493F40; color: #FAF6F3; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg>Réserver en ligne</a>
+<a href="https://www.planity.com/almeida-beauty-77148-salins" target="_blank" rel="noopener" class="menu-rdv" data-goatcounter-click="planity-entete" style="text-decoration: none; background: #493F40; color: #FAF6F3; padding: 12px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg>Réserver en ligne</a>
 </nav>
 </header>
 
@@ -129,8 +162,13 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <span style="font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 40px; line-height: 1">−15 %</span>
 <span style="flex: 1 1 320px"><strong style="font-weight: 500">Offre de lancement jusqu'au 31 décembre 2026</strong><br>Sur toutes les prestations, sauf le nail art (French, baby boomer, nail art au doigt, strass), les déposes et l'épilation au fil.</span>
 </div>
+<nav class="tarifs-acces" aria-label="Aller aux tarifs">
+<a href="#tarifs-ongles">Ongles</a>
+<a href="#tarifs-cils">Cils</a>
+<a href="#tarifs-visage">Visage &amp; sourcils</a>
+</nav>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: start">
-<article style="background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<article id="tarifs-ongles" class="tarifs" style="background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
 <span style="width: 56px; height: 56px; border-radius: 50%; background: #EFE4E0; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#493F40" stroke-width="1.4" aria-hidden="true"><rect x="9" y="2" width="6" height="7" rx="1"></rect><path d="M7 12a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v8a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"></path></svg></span>
 <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px">Ongles</h3>
 <p style="margin: 0; color: #6E5F5D; font-size: 16px">Mains et pieds soignés, tenue longue durée, avec les produits professionnels Elyamage, Andreia et L'Atelier Nail.</p>
@@ -155,7 +193,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <a href="https://www.planity.com/almeida-beauty-77148-salins" target="_blank" rel="noopener" data-goatcounter-click="planity-ongles" style="text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #493F40; color: #FAF6F3; margin-top: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg>Réserver mes ongles</a>
 <p class="lien-wa" style="margin: 0">ou <a href="https://wa.me/33633620037?text=Bonjour%20%21%20je%20souhaiterais%20prendre%20rendez-vous%20chez%20Almeida%20Beauty%20pour%20les%20ongles%20%F0%9F%A4%8D">par WhatsApp</a></p>
 </article>
-<article style="background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<article id="tarifs-cils" class="tarifs" style="background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
 <span style="width: 56px; height: 56px; border-radius: 50%; background: #EFE4E0; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#493F40" stroke-width="1.4" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span>
 <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px">Cils</h3>
 <p style="margin: 0; color: #6E5F5D; font-size: 16px">Un regard sublimé, du plus naturel au plus intense, adapté à la forme de vos yeux.</p>
@@ -176,7 +214,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <a href="https://www.planity.com/almeida-beauty-77148-salins" target="_blank" rel="noopener" data-goatcounter-click="planity-cils" style="text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #493F40; color: #FAF6F3; margin-top: 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg>Réserver mes cils</a>
 <p class="lien-wa" style="margin: 0">ou <a href="https://wa.me/33633620037?text=Bonjour%20%21%20je%20souhaiterais%20prendre%20rendez-vous%20chez%20Almeida%20Beauty%20pour%20les%20cils%20%F0%9F%A4%8D">par WhatsApp</a></p>
 </article>
-<article style="background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<article id="tarifs-visage" class="tarifs" style="background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
 <span style="width: 56px; height: 56px; border-radius: 50%; background: #EFE4E0; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#493F40" stroke-width="1.4" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"></path></svg></span>
 <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px">Visage &amp; sourcils</h3>
 <p style="margin: 0; color: #6E5F5D; font-size: 16px">Une peau nette, hydratée et lumineuse grâce aux soins et masques professionnels House of Peau, et des sourcils structurés qui subliment le visage.</p>
@@ -245,10 +283,10 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <div class="defile" style="position: relative; overflow: hidden; margin: 0 -24px; padding: 0 24px">
 <div class="defile-piste" style="display: flex; gap: 16px; width: max-content">
 <div style="display: flex; gap: 16px">
-<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rose-lacte.mp4" poster="images/gainage-rose-lacte-affiche.jpg" autoplay muted loop playsinline preload="auto" aria-label="Gainage rose lacté sur ongle naturel, en vidéo" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage rose lacté sur ongle naturel</figcaption></figure>
+<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rose-lacte.mp4" poster="images/gainage-rose-lacte-affiche.jpg" muted loop playsinline preload="none" aria-label="Gainage rose lacté sur ongle naturel, en vidéo" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage rose lacté sur ongle naturel</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/gainage-finitions-pinceau.jpg" alt="Finitions du gainage au pinceau fin, au ras de la cuticule" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Finitions au pinceau fin, au ras de la cuticule</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/gainage-pince-courbure.jpg" alt="Pince utilisée pour donner la courbure au gainage rose" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Pincement pour une courbure parfaite</figcaption></figure>
-<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-finitions-video.mp4" poster="images/gainage-finitions-video-affiche.jpg" autoplay muted loop playsinline preload="auto" aria-label="Finitions du gainage au pinceau fin, au ras de la cuticule, en vidéo" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Finitions du gainage au pinceau fin, en vidéo</figcaption></figure>
+<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-finitions-video.mp4" poster="images/gainage-finitions-video-affiche.jpg" muted loop playsinline preload="none" aria-label="Finitions du gainage au pinceau fin, au ras de la cuticule, en vidéo" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Finitions du gainage au pinceau fin, en vidéo</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-nail-art.jpg" alt="Demi capsule avec nail art : rose, rouge pailleté et fleur" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Demi capsule avec nail art</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/cils-sourcils.jpg" alt="Pose d'extension de cils mixte" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Pose d'extension de cils mixte</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-french.jpg" alt="Gainage sur ongle naturel avec French" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel avec French</figcaption></figure>
@@ -256,13 +294,13 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-nude-paillettes.jpg" alt="Gainage nude sur ongle naturel avec deux ongles pailletés" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel nude</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-rose-paillete.jpg" alt="Gainage rose sur ongle naturel avec un ongle cat eyes" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel avec cat eyes</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-french-amande.jpg" alt="French blanche sur ongles longs en amande" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">French amande</figcaption></figure>
-<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rosee.mp4" poster="images/gainage-rosee-affiche.jpg" autoplay muted loop playsinline preload="auto" aria-label="Gainage sur ongle naturel rosée, en vidéo" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel rosée</figcaption></figure>
+<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rosee.mp4" poster="images/gainage-rosee-affiche.jpg" muted loop playsinline preload="none" aria-label="Gainage sur ongle naturel rosée, en vidéo" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel rosée</figcaption></figure>
 </div>
 <div aria-hidden="true" style="display: flex; gap: 16px">
-<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rose-lacte.mp4" poster="images/gainage-rose-lacte-affiche.jpg" autoplay muted loop playsinline preload="auto" aria-label="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage rose lacté sur ongle naturel</figcaption></figure>
+<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rose-lacte.mp4" poster="images/gainage-rose-lacte-affiche.jpg" muted loop playsinline preload="none" aria-label="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage rose lacté sur ongle naturel</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Finitions au pinceau fin, au ras de la cuticule</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Pincement pour une courbure parfaite</figcaption></figure>
-<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-finitions-video.mp4" poster="images/gainage-finitions-video-affiche.jpg" autoplay muted loop playsinline preload="auto" aria-label="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Finitions du gainage au pinceau fin, en vidéo</figcaption></figure>
+<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-finitions-video.mp4" poster="images/gainage-finitions-video-affiche.jpg" muted loop playsinline preload="none" aria-label="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Finitions du gainage au pinceau fin, en vidéo</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Demi capsule avec nail art</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Pose d'extension de cils mixte</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel avec French</figcaption></figure>
@@ -270,7 +308,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel nude</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel avec cat eyes</figcaption></figure>
 <figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" class="defile-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"><figcaption style="font-size: 15px; color: #6E5F5D">French amande</figcaption></figure>
-<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rosee.mp4" poster="images/gainage-rosee-affiche.jpg" autoplay muted loop playsinline preload="auto" aria-label="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel rosée</figcaption></figure>
+<figure class="defile-fig" style="margin: 0; flex: none; display: flex; flex-direction: column; gap: 10px"><video class="defile-img defile-video" src="images/gainage-rosee.mp4" poster="images/gainage-rosee-affiche.jpg" muted loop playsinline preload="none" aria-label="" style="display: block; flex: none; height: 420px; width: 315px; object-fit: cover; border-radius: 16px"></video><figcaption style="font-size: 15px; color: #6E5F5D">Gainage sur ongle naturel rosée</figcaption></figure>
 </div>
 </div>
 </div>
@@ -283,7 +321,8 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4.5vw, 54px); line-height: 1.1">Ce que disent nos clientes</h2>
 <p style="margin: 0; font-size: 17px; color: #6E5F5D"><span aria-hidden="true" style="color: #9E7A6E; letter-spacing: 3px">★★★★★</span> <strong style="font-weight: 500; color: #493F40">5,0 sur 5</strong> · 12 avis Google</p>
 </div>
-<div id="avis-clientes" style="width: 100%; max-width: 1120px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; text-align: center">
+<p class="avis-aide" style="margin: 0; font-size: 14px; color: #6E5F5D">Faites glisser pour lire les avis</p>
+<div id="avis-clientes" tabindex="0" role="region" aria-label="Avis des clientes" style="width: 100%; max-width: 1120px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; text-align: center">
 <figure style="margin: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E9DDD8; border-radius: 20px; padding: 40px 32px; display: flex; flex-direction: column; align-items: center; gap: 18px">
 <span role="img" aria-label="Note : 5 sur 5" style="color: #9E7A6E; font-size: 20px; letter-spacing: 4px">★★★★★</span>
 <blockquote style="margin: 0; flex-grow: 1; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(20px, 2vw, 23px); line-height: 1.45">« Beaucoup de professionnalisme, ce fut un moment détente. Lieu agréable et chaleureux. Je reviendrais ! »</blockquote>
@@ -379,6 +418,23 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 </div>
 </section>
 
+<section id="questions" class="faq" style="background: #F3E9E5">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: #6E5F5D; font-weight: 400">Questions fréquentes</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4.5vw, 54px); line-height: 1.1">Avant votre venue</h2>
+</div>
+<div style="flex: 1 1 520px; min-width: 0">
+<details><summary>Comment prendre rendez-vous ?</summary><p>En ligne sur <a href="https://www.planity.com/almeida-beauty-77148-salins" target="_blank" rel="noopener" data-goatcounter-click="planity-faq">Planity</a>, 24h/24, ou par téléphone et WhatsApp au <a href="tel:+33633620037">06 33 62 00 37</a>. L'institut reçoit uniquement sur rendez-vous, 7j/7 de 9h à 22h.</p></details>
+<details><summary>Où se garer et par où entrer ?</summary><p>Repérez la plaque Almeida Beauty à l'entrée, au 1 chemin des Edits. Vous pouvez stationner dans la cour, juste devant l'institut. L'entrée se fait par la baie vitrée.</p></details>
+<details><summary>Quels moyens de paiement acceptez-vous ?</summary><p>Les espèces, la carte bancaire (sans contact ou avec code), Apple Pay et Google Pay.</p></details>
+<details><summary>La dépose est-elle comprise ?</summary><p>La dépose est offerte avec une nouvelle pose. Sans nouvelle pose, la dépose complète est à 10 €. La dépose extérieure est à 15 €.</p></details>
+<details><summary>Quand faire un remplissage de cils ?</summary><p>Jusqu'à 3 semaines après la pose de vos extensions.</p></details>
+<details><summary>Comment les outils sont-ils nettoyés ?</summary><p>Ils sont désinfectés, passés aux ultrasons, nettoyés puis stérilisés 20 minutes à 200 °C entre chaque cliente. La pochette scellée est ouverte devant vous. <a href="#hygiene">Voir le protocole</a></p></details>
+</div>
+</div>
+</section>
+
 <section id="contact" style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: stretch">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 12px">
@@ -399,7 +455,7 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <dt style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #6E5F5D; padding-top: 3px">Paiement</dt>
 <dd style="margin: 0; display: flex; flex-direction: column; gap: 10px"><span>Espèces, carte bancaire (sans contact ou avec code) et paiement mobile.</span><span style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">Espèces</span><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">Visa</span><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">Mastercard</span><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">American Express</span><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">Maestro</span><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">V Pay</span><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">Apple Pay</span><span style="display: inline-flex; align-items: center; padding: 5px 12px; border: 1px solid #D9C9C3; border-radius: 8px; background: #FFFFFF; font-size: 14px; font-weight: 400; white-space: nowrap">Google Pay</span></span></dd>
 <dt style="font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: #6E5F5D; padding-top: 3px">Accès</dt>
-<dd style="margin: 0">Stationnement dans la cour, juste devant l'institut. Entrée par la baie vitrée.</dd>
+<dd style="margin: 0">Repérez la plaque Almeida Beauty à l'entrée. Stationnement dans la cour, juste devant l'institut. Entrée par la baie vitrée.</dd>
 </dl>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="https://www.planity.com/almeida-beauty-77148-salins" target="_blank" rel="noopener" data-goatcounter-click="planity-contact" style="text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 400; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #493F40; color: #FAF6F3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path><path d="M9 15l2 2 4-4"></path></svg>Réserver en ligne</a>
@@ -411,7 +467,8 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 </div>
 </div>
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<img loading="lazy" src="images/baie-vitree.jpg" alt="La baie vitrée de l'institut, vue de l'extérieur" style="display: block; width: 100%; aspect-ratio: 13 / 11; object-fit: cover; border-radius: 20px">
+<figure style="margin: 0"><img loading="lazy" src="images/entree-propriete.jpg" alt="L'entrée depuis la rue : portail ouvert, allée en gravier et plaque Almeida Beauty sur la clôture en bois" style="display: block; width: 100%; aspect-ratio: 1200 / 783; object-fit: cover; border-radius: 20px"><figcaption style="margin-top: 8px; font-size: 15px; color: #6E5F5D">L'entrée depuis la rue : repérez la plaque Almeida Beauty</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="images/baie-vitree.jpg" alt="La baie vitrée de l'institut, vue de l'extérieur" style="display: block; width: 100%; aspect-ratio: 13 / 11; object-fit: cover; border-radius: 20px"><figcaption style="margin-top: 8px; font-size: 15px; color: #6E5F5D">L'entrée de l'institut, par la baie vitrée</figcaption></figure>
 <aside aria-label="Nos marques" style="background: #493F40; color: #FAF6F3; border-radius: 20px; padding: 28px 32px; display: flex; flex-direction: column; gap: 12px">
 <p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: #E3D6D1; font-weight: 400">Nos marques</p>
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.15">Des produits professionnels, choisis avec soin</p>
@@ -468,75 +525,75 @@ a{color:#493F40}a:hover{color:#8A6F6A}
 <a href="villes-proches.html" style="color: #FAF6F3">Villes proches</a>
 <a href="https://www.instagram.com/almd.beautyy/" style="color: #FAF6F3">Instagram</a>
 </nav>
-<span style="color: #E3D6D1">© 2026 Almeida Beauty · EI · SIRET 132 588 930 00017</span>
+<span style="color: #E3D6D1">© <span class="annee">2026</span> Almeida Beauty · EI · SIRET 132 588 930 00017</span>
 </div>
 <section id="mentions" aria-label="Mentions légales" style="border-top: 1px solid rgba(250,246,243,0.2)">
 <div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; font-size: 14px; line-height: 1.65; color: #E3D6D1">
 <div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Mentions légales</h2><p style="margin: 0">Site www.almeidabeauty.fr, édité par :<br>Almeida Beauty, Emma Almeida, entrepreneur individuel (EI)<br>1 chemin des Edits, 77148 Salins<br>SIRET 132 588 930 00017 · immatriculée au RNE<br>Code APE 9602B (soins de beauté)<br>06 33 62 00 37 · contact@almeidabeauty.fr<br>Directrice de la publication : Emma Almeida</p></div>
-<div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Hébergement</h2><p style="margin: 0">Le site www.almeidabeauty.fr est hébergé par :<br>OVH SAS<br>2 rue Kellermann, 59100 Roubaix, France<br>www.ovhcloud.com</p></div>
-<div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Données personnelles</h2><p style="margin: 0">Ce site ne dépose pas de cookie de mesure d'audience. Pour connaître sa fréquentation, il utilise GoatCounter, un outil de statistiques anonymes et sans cookie : aucune donnée ne permet de vous identifier. Le formulaire « Être rappelé(e) » recueille vos nom, prénom, numéro de téléphone et le soin souhaité, avec votre accord, dans le seul but de vous recontacter. Ces données ne sont ni revendues ni utilisées pour de la publicité, et sont supprimées au plus tard 3 mois après votre demande. Les avis clientes affichés sont des extraits d'avis Google publiés par nos clientes. Les informations transmises par téléphone, e-mail, WhatsApp ou Instagram servent uniquement à la gestion de vos rendez-vous. Pour toute demande d'accès ou de suppression : contact@almeidabeauty.fr.</p></div>
+<div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Hébergement</h2><p style="margin: 0">Le site www.almeidabeauty.fr est hébergé par :<br>GitHub, Inc. (service GitHub Pages)<br>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>github.com<br>Nom de domaine et e-mails : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France</p></div>
+<div><h2 style="margin: 0 0 8px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 400; color: #FAF6F3">Données personnelles</h2><p style="margin: 0">Ce site ne dépose pas de cookie de mesure d'audience. Pour connaître sa fréquentation, il utilise GoatCounter, un outil de statistiques anonymes et sans cookie : aucune donnée ne permet de vous identifier. Le formulaire « Être rappelé(e) » recueille vos nom, prénom, numéro de téléphone et le soin souhaité, avec votre accord, dans le seul but de vous recontacter. Il est transmis à Emma par e-mail via le service Web3Forms, ou par WhatsApp si vous choisissez ce bouton. Ces données ne sont ni revendues ni utilisées pour de la publicité, et sont supprimées au plus tard 3 mois après votre demande. Les avis clientes affichés sont des extraits d'avis Google publiés par nos clientes. Les informations transmises par téléphone, e-mail, WhatsApp ou Instagram servent uniquement à la gestion de vos rendez-vous. Pour toute demande d'accès ou de suppression : contact@almeidabeauty.fr.</p></div>
 </div>
 </section>
 </footer>
 <a class="bandeau-photos" href="#realisations" aria-label="Voir nos réalisations" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; overflow: hidden; background: rgba(250,246,243,0.94); border-top: 1px solid #E3D6D1">
 <div class="bandeau-piste" style="display: flex; gap: 8px; padding: 8px; width: max-content">
 <div style="display: flex; gap: 8px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nail-art.jpg" data-photo="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-finitions-pinceau.jpg" data-photo="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-pince-courbure.jpg" data-photo="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/cils-sourcils.jpg" data-photo="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french.jpg" data-photo="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rouge.jpg" data-photo="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nude-paillettes.jpg" data-photo="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rose-paillete.jpg" data-photo="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french-amande.jpg" data-photo="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nail-art.jpg" data-photo="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-finitions-pinceau.jpg" data-photo="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-pince-courbure.jpg" data-photo="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/cils-sourcils.jpg" data-photo="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french.jpg" data-photo="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rouge.jpg" data-photo="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nude-paillettes.jpg" data-photo="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rose-paillete.jpg" data-photo="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french-amande.jpg" data-photo="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nail-art.jpg" data-photo="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-finitions-pinceau.jpg" data-photo="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-pince-courbure.jpg" data-photo="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/cils-sourcils.jpg" data-photo="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french.jpg" data-photo="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rouge.jpg" data-photo="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nude-paillettes.jpg" data-photo="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rose-paillete.jpg" data-photo="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french-amande.jpg" data-photo="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
 </div>
 <div aria-hidden="true" style="display: flex; gap: 8px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
-<img loading="lazy" class="bandeau-img" src="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nail-art.jpg" data-photo="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-finitions-pinceau.jpg" data-photo="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-pince-courbure.jpg" data-photo="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/cils-sourcils.jpg" data-photo="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french.jpg" data-photo="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rouge.jpg" data-photo="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nude-paillettes.jpg" data-photo="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rose-paillete.jpg" data-photo="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french-amande.jpg" data-photo="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nail-art.jpg" data-photo="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-finitions-pinceau.jpg" data-photo="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-pince-courbure.jpg" data-photo="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/cils-sourcils.jpg" data-photo="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french.jpg" data-photo="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rouge.jpg" data-photo="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nude-paillettes.jpg" data-photo="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rose-paillete.jpg" data-photo="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french-amande.jpg" data-photo="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nail-art.jpg" data-photo="images/ongles-nail-art.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-finitions-pinceau.jpg" data-photo="images/gainage-finitions-pinceau.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/gainage-pince-courbure.jpg" data-photo="images/gainage-pince-courbure.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/cils-sourcils.jpg" data-photo="images/cils-sourcils.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french.jpg" data-photo="images/ongles-french.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rouge.jpg" data-photo="images/ongles-rouge.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-nude-paillettes.jpg" data-photo="images/ongles-nude-paillettes.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-rose-paillete.jpg" data-photo="images/ongles-rose-paillete.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
+<img loading="lazy" class="bandeau-img" src="images/vignettes/ongles-french-amande.jpg" data-photo="images/ongles-french-amande.jpg" alt="" style="display: block; flex: none; width: 56px; height: 56px; object-fit: cover; border-radius: 10px">
 </div>
 </div>
 </a>
@@ -612,7 +669,7 @@ function fermer(){vv.pause();v.classList.remove('ouverte');document.body.style.o
 function indice(src){for(var k=0;k<photos.length;k++)if(photos[k].src===src)return k;return 0;}
 document.addEventListener('click',function(e){
   var t=e.target;
-  if(t.classList&&(t.classList.contains('bandeau-img')||t.classList.contains('defile-img'))){e.preventDefault();ouvrir(indice(t.getAttribute('src')));}
+  if(t.classList&&(t.classList.contains('bandeau-img')||t.classList.contains('defile-img'))){e.preventDefault();ouvrir(indice(t.getAttribute('data-photo')||t.getAttribute('src')));}
 });
 v.querySelector('.v-fermer').addEventListener('click',fermer);
 v.querySelector('.v-prec').addEventListener('click',function(){montrer(cur-1);});
@@ -696,6 +753,18 @@ b.hidden=false;icones();
 b.addEventListener('click',function(){if(v.paused){arret=false;lancer();}else{arret=true;v.pause();}});
 if('IntersectionObserver' in window){new IntersectionObserver(function(e){visible=e[0].isIntersecting;if(visible)lancer();else v.pause();}).observe(v);}else lancer();
 document.addEventListener('visibilitychange',function(){if(!document.hidden)lancer();});
+})();
+</script>
+<script>[].forEach.call(document.querySelectorAll('.annee'),function(e){e.textContent=Math.max(2026,new Date().getFullYear());});</script>
+<script>
+// Vidéos de la galerie : téléchargées et lues seulement quand elles sont à l'écran
+(function(){
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var vs=[].slice.call(document.querySelectorAll('.defile-video'));
+function lire(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+if(!('IntersectionObserver' in window)){vs.forEach(lire);return;}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)lire(e.target);else e.target.pause();});});
+vs.forEach(function(v){o.observe(v);});
 })();
 </script>
 </body>
