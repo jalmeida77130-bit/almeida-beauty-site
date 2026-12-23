@@ -23,6 +23,7 @@ header.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-
 .surtitre{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:#6E5F5D;margin:0 0 12px}
 h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;margin:0}
 h1{font-size:clamp(40px,5.4vw,66px);line-height:1.05}
+h1 .surtitre{display:block;font-family:'Jost',sans-serif;line-height:1.6;margin-bottom:20px}
 h2{font-size:clamp(32px,4vw,46px);line-height:1.12}
 .tete{display:flex;flex-wrap:wrap;align-items:center;gap:36px 56px;padding-top:32px;padding-bottom:72px}
 .tete>div{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:20px}
