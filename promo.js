@@ -1,8 +1,9 @@
 // Partagé par l'accueil et les pages ongles, cils, visage-sourcils
 // 4. Promotion -15 % : prix barrés jusqu'à la date de fin (pour retirer : mettre PROMO_FIN à '' ou supprimer ce bloc)
+// Après cette date, les éléments .apres-promo (carte de fidélité) remplacent les bandeaux de l'offre
 (function(){
 var PROMO_FIN='2026-12-31',PROMO_TAUX=15;
-if(!PROMO_FIN||new Date()>new Date(PROMO_FIN+'T23:59:59')){[].forEach.call(document.querySelectorAll('.promo-lancement'),function(el){el.style.display='none';});return;}
+if(!PROMO_FIN||new Date()>new Date(PROMO_FIN+'T23:59:59')){[].forEach.call(document.querySelectorAll('.promo-lancement'),function(el){el.style.display='none';});[].forEach.call(document.querySelectorAll('.apres-promo'),function(el){el.hidden=false;});return;}
 var sec=document.getElementById('prestations');if(!sec)return;
 function fmt(n){return n.toFixed(2).replace('.',',').replace(',00','')+' €';}
 [].forEach.call(sec.querySelectorAll('li'),function(li){
