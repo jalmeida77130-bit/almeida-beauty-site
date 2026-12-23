@@ -1,0 +1,86 @@
+/* Styles communs aux pages ongles.html, cils.html et visage-sourcils.html */
+@font-face{font-family:'Jost';font-style:normal;font-weight:100 900;font-display:swap;src:url(polices/jost-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(polices/cormorant-garamond-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url(polices/cormorant-garamond-latin-wght-italic.woff2) format('woff2')}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FAF6F3;font-family:'Jost',sans-serif;font-weight:300;color:#493F40;font-size:17px;line-height:1.6}
+a{color:#493F40}a:hover{color:#8A6F6A}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:22px 24px;max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:16px;text-decoration:none;color:#493F40}
+.logo b{display:flex;align-items:center;gap:8px;font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:500;line-height:1}
+.logo b i{width:1px;height:30px;background:#493F40}
+.logo span{font-size:13px;letter-spacing:.32em;font-weight:400}
+.menu{display:flex;align-items:center;gap:28px;font-size:15px;font-weight:400}
+.menu a{text-decoration:none;padding:10px 0;white-space:nowrap}
+.menu a[aria-current]{border-bottom:1px solid #493F40}
+.btn{text-decoration:none;background:#493F40;color:#FAF6F3 !important;padding:12px 26px;border-radius:999px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #493F40;font-weight:400;text-align:center}
+.menu .btn{padding:10px 24px}
+.btn.clair{background:transparent;color:#493F40 !important}
+.boutons{display:flex;flex-wrap:wrap;gap:12px}
+.surtitre{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:#6E5F5D;margin:0 0 12px}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;margin:0}
+h1{font-size:clamp(40px,5.4vw,66px);line-height:1.05}
+h2{font-size:clamp(32px,4vw,46px);line-height:1.12}
+.tete{display:flex;flex-wrap:wrap;align-items:center;gap:36px 56px;padding-top:32px;padding-bottom:72px}
+.tete>div{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.tete p{margin:0}
+.tete .intro{font-size:19px;color:#6E5F5D;max-width:34em}
+.tete>img{flex:1 1 340px;min-width:0;max-width:480px;width:100%;height:540px;object-fit:cover;border-radius:240px 240px 20px 20px;margin:0 auto}
+.atouts{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid #E3D6D1;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;color:#6E5F5D}
+section.bloc{padding:80px 0}
+section.blanc{background:#fff}
+section.rose{background:#F3E9E5}
+.deux{display:flex;flex-wrap:wrap;gap:32px 64px;align-items:flex-start}
+.deux>*{flex:1 1 420px;min-width:0}
+.choix{margin:28px 0 0;padding:0;list-style:none}
+.choix li{padding:18px 0;border-top:1px solid #E3D6D1}
+.choix strong{display:block;font-weight:500;font-size:18px}
+.choix span{color:#6E5F5D}
+.promo{margin:0 0 12px;padding:14px 20px;border-radius:14px;background:#CCB5AF;font-weight:400;font-size:15px}
+.tarifs{background:#fff;border:1px solid #E9DDD8;border-radius:20px;padding:20px 32px 28px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.photos figure{margin:0}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.photos figcaption{margin-top:8px;font-size:15px;color:#6E5F5D}
+.avis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:32px}
+.avis figure{margin:0;background:#fff;border:1px solid #E9DDD8;border-radius:20px;padding:28px 26px;display:flex;flex-direction:column;gap:14px}
+.avis blockquote{margin:0;flex-grow:1;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:21px;line-height:1.45}
+.avis .etoiles{color:#9E7A6E;letter-spacing:4px}
+.avis figcaption{font-size:15px;color:#6E5F5D}
+.avis figcaption strong{font-weight:500;color:#493F40}
+.faq details{border-top:1px solid #E3D6D1}
+.faq details:last-child{border-bottom:1px solid #E3D6D1}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:18px;font-weight:400;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:26px;line-height:1;color:#8A6F6A}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0;padding:0 32px 20px 0;color:#6E5F5D}
+.fin{background:#493F40;color:#FAF6F3;border-radius:28px;padding:clamp(32px,5vw,56px);margin:80px auto;max-width:1192px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.tel{white-space:nowrap}
+.barre{display:none}
+.fin p{margin:10px 0 0;color:#E3D6D1}
+.fin .btn{background:#FAF6F3;color:#493F40 !important;border-color:#FAF6F3}
+.fin .btn.clair{background:transparent;color:#FAF6F3 !important}
+footer{background:#493F40;color:#FAF6F3}
+footer .wrap{padding:40px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 24px;font-size:15px}
+footer a{color:#FAF6F3}
+footer span{color:#E3D6D1}
+@media (max-width:760px){
+.menu{width:100%;justify-content:space-between;gap:8px;font-size:clamp(13px,3.8vw,15px)}
+.menu .btn{display:none}
+.tete{padding-top:8px;padding-bottom:56px}
+.tete>div{flex-basis:100%}
+.tete>img{flex:0 0 auto;height:360px;order:-1}
+section.bloc{padding:56px 0}
+.deux>*{flex-basis:100%}
+.tarifs{padding:12px 20px 20px}
+.photos{grid-template-columns:1fr 1fr;gap:12px}
+.fin{margin:56px 16px}
+.boutons .btn{flex:1 1 100%}
+.barre{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,246,243,.96);border-top:1px solid #E3D6D1}
+.barre .btn{flex:1;padding:12px 14px}
+footer{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+}
