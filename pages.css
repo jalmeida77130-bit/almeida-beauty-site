@@ -40,6 +40,7 @@ section.rose{background:#F3E9E5}
 .choix li{padding:18px 0;border-top:1px solid #E3D6D1}
 .choix strong{display:block;font-weight:500;font-size:18px}
 .choix span{color:#6E5F5D}
+.fetes{margin:0;padding:14px 20px;border-radius:14px;background:#EFE4E0;font-size:15px}
 .promo{margin:0 0 12px;padding:14px 20px;border-radius:14px;background:#CCB5AF;font-weight:400;font-size:15px}
 .tarifs{background:#fff;border:1px solid #E9DDD8;border-radius:20px;padding:20px 32px 28px}
 .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
